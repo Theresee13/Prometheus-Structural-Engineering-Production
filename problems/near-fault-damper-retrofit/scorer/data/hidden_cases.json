@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "cases": [
+    {
+      "case_id": "hidden_nf_01",
+      "dt_s": 0.02,
+      "duration_s": 27.0,
+      "pga_g": 0.56,
+      "pulse_period_s": 0.86,
+      "pulse_phase_rad": 0.74,
+      "pulse_width_s": 1.75,
+      "center_s": 6.7,
+      "broadband_fraction": 0.22,
+      "tail_decay_s": 7.4,
+      "component_seed": 4101
+    },
+    {
+      "case_id": "hidden_nf_02",
+      "dt_s": 0.02,
+      "duration_s": 28.0,
+      "pga_g": 0.6,
+      "pulse_period_s": 0.98,
+      "pulse_phase_rad": 1.62,
+      "pulse_width_s": 2.05,
+      "center_s": 7.2,
+      "broadband_fraction": 0.26,
+      "tail_decay_s": 8.0,
+      "component_seed": 4102
+    },
+    {
+      "case_id": "hidden_nf_03",
+      "dt_s": 0.02,
+      "duration_s": 29.0,
+      "pga_g": 0.62,
+      "pulse_period_s": 1.1,
+      "pulse_phase_rad": 2.48,
+      "pulse_width_s": 2.35,
+      "center_s": 7.7,
+      "broadband_fraction": 0.31,
+      "tail_decay_s": 8.7,
+      "component_seed": 4103
+    },
+    {
+      "case_id": "hidden_nf_04",
+      "dt_s": 0.02,
+      "duration_s": 30.0,
+      "pga_g": 0.64,
+      "pulse_period_s": 1.22,
+      "pulse_phase_rad": 3.05,
+      "pulse_width_s": 2.7,
+      "center_s": 8.4,
+      "broadband_fraction": 0.32,
+      "tail_decay_s": 9.4,
+      "component_seed": 4104
+    },
+    {
+      "case_id": "hidden_nf_05",
+      "dt_s": 0.02,
+      "duration_s": 31.0,
+      "pga_g": 0.61,
+      "pulse_period_s": 1.36,
+      "pulse_phase_rad": 4.12,
+      "pulse_width_s": 2.95,
+      "center_s": 8.9,
+      "broadband_fraction": 0.29,
+      "tail_decay_s": 10.2,
+      "component_seed": 4105
+    },
+    {
+      "case_id": "hidden_nf_06",
+      "dt_s": 0.02,
+      "duration_s": 32.0,
+      "pga_g": 0.58,
+      "pulse_period_s": 1.46,
+      "pulse_phase_rad": 5.02,
+      "pulse_width_s": 3.05,
+      "center_s": 9.5,
+      "broadband_fraction": 0.34,
+      "tail_decay_s": 10.8,
+      "component_seed": 4106
+    },
+    {
+      "case_id": "hidden_nf_07",
+      "dt_s": 0.02,
+      "duration_s": 26.0,
+      "pga_g": 0.49,
+      "pulse_period_s": 1.18,
+      "pulse_phase_rad": 1.05,
+      "pulse_width_s": 2.4,
+      "center_s": 6.4,
+      "broadband_fraction": 0.18,
+      "tail_decay_s": 6.3,
+      "component_seed": 4107
+    },
+    {
+      "case_id": "hidden_nf_08",
+      "dt_s": 0.02,
+      "duration_s": 30.0,
+      "pga_g": 0.53,
+      "pulse_period_s": 0.91,
+      "pulse_phase_rad": 5.66,
+      "pulse_width_s": 1.9,
+      "center_s": 9.1,
+      "broadband_fraction": 0.3,
+      "tail_decay_s": 9.9,
+      "component_seed": 4108
+    }
+  ]
+}
+

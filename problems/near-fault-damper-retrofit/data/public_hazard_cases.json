@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "cases": [
+    {
+      "case_id": "public_nf_01",
+      "dt_s": 0.02,
+      "duration_s": 26.0,
+      "pga_g": 0.46,
+      "pulse_period_s": 0.9,
+      "pulse_phase_rad": 0.3,
+      "pulse_width_s": 1.8,
+      "center_s": 6.8,
+      "broadband_fraction": 0.2,
+      "tail_decay_s": 6.8,
+      "component_seed": 1201
+    },
+    {
+      "case_id": "public_nf_02",
+      "dt_s": 0.02,
+      "duration_s": 28.0,
+      "pga_g": 0.52,
+      "pulse_period_s": 1.08,
+      "pulse_phase_rad": 1.1,
+      "pulse_width_s": 2.25,
+      "center_s": 7.3,
+      "broadband_fraction": 0.27,
+      "tail_decay_s": 8.2,
+      "component_seed": 1202
+    },
+    {
+      "case_id": "public_nf_03",
+      "dt_s": 0.02,
+      "duration_s": 30.0,
+      "pga_g": 0.58,
+      "pulse_period_s": 1.28,
+      "pulse_phase_rad": 2.0,
+      "pulse_width_s": 2.7,
+      "center_s": 8.4,
+      "broadband_fraction": 0.31,
+      "tail_decay_s": 9.7,
+      "component_seed": 1203
+    },
+    {
+      "case_id": "public_nf_04",
+      "dt_s": 0.02,
+      "duration_s": 31.0,
+      "pga_g": 0.61,
+      "pulse_period_s": 1.42,
+      "pulse_phase_rad": 2.6,
+      "pulse_width_s": 3.0,
+      "center_s": 9.2,
+      "broadband_fraction": 0.33,
+      "tail_decay_s": 10.4,
+      "component_seed": 1204
+    }
+  ]
+}
+

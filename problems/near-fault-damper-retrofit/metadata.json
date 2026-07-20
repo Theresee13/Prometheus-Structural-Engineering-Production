@@ -1,0 +1,15 @@
+{
+  "id": "near-fault-damper-retrofit",
+  "name": "Near-Fault Damper Retrofit",
+  "version": "1.0.0",
+  "author": "Theresee13",
+  "tags": [
+    "prometheus",
+    "structures",
+    "seismic_retrofit",
+    "dynamic_analysis",
+    "optimization"
+  ],
+  "expected_output": "/tmp/output/retrofit_design.json"
+}
+

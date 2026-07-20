@@ -1,0 +1,68 @@
+{
+  "design_id": "starter-weak-valid",
+  "story_retrofit": [
+    {
+      "story": 1,
+      "damper_sets": 0,
+      "brace_area_in2_per_set": 0.0,
+      "damper_c_kip_s_per_in_per_set": 0.0,
+      "collector_upgrade": false
+    },
+    {
+      "story": 2,
+      "damper_sets": 0,
+      "brace_area_in2_per_set": 0.0,
+      "damper_c_kip_s_per_in_per_set": 0.0,
+      "collector_upgrade": false
+    },
+    {
+      "story": 3,
+      "damper_sets": 0,
+      "brace_area_in2_per_set": 0.0,
+      "damper_c_kip_s_per_in_per_set": 0.0,
+      "collector_upgrade": false
+    },
+    {
+      "story": 4,
+      "damper_sets": 0,
+      "brace_area_in2_per_set": 0.0,
+      "damper_c_kip_s_per_in_per_set": 0.0,
+      "collector_upgrade": false
+    },
+    {
+      "story": 5,
+      "damper_sets": 0,
+      "brace_area_in2_per_set": 0.0,
+      "damper_c_kip_s_per_in_per_set": 0.0,
+      "collector_upgrade": false
+    },
+    {
+      "story": 6,
+      "damper_sets": 0,
+      "brace_area_in2_per_set": 0.0,
+      "damper_c_kip_s_per_in_per_set": 0.0,
+      "collector_upgrade": false
+    },
+    {
+      "story": 7,
+      "damper_sets": 0,
+      "brace_area_in2_per_set": 0.0,
+      "damper_c_kip_s_per_in_per_set": 0.0,
+      "collector_upgrade": false
+    },
+    {
+      "story": 8,
+      "damper_sets": 0,
+      "brace_area_in2_per_set": 0.0,
+      "damper_c_kip_s_per_in_per_set": 0.0,
+      "collector_upgrade": false
+    }
+  ],
+  "roof_tuned_mass": {
+    "mass_ratio": 0.0,
+    "period_s": 1.1,
+    "damping_ratio": 0.1
+  },
+  "declared_total_cost_kusd": 0.0
+}
+

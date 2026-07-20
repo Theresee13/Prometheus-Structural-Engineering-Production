@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "case_generation": {
+    "dt_s": 0.02,
+    "duration_s_range": [
+      24.0,
+      32.0
+    ],
+    "pga_g_range": [
+      0.44,
+      0.64
+    ],
+    "pulse_period_s_range": [
+      0.82,
+      1.48
+    ],
+    "pulse_width_s_range": [
+      1.65,
+      3.1
+    ],
+    "center_s_range": [
+      6.2,
+      9.8
+    ],
+    "broadband_fraction_range": [
+      0.18,
+      0.34
+    ],
+    "tail_decay_s_range": [
+      6.0,
+      11.0
+    ],
+    "component_count": 5
+  },
+  "scoring_targets": {
+    "max_story_drift_ratio": {
+      "full_credit_at_or_below": 0.0124,
+      "zero_credit_at_or_above": 0.0185,
+      "collapse_cap_at_or_above": 0.025
+    },
+    "max_floor_accel_g": {
+      "full_credit_at_or_below": 2.55,
+      "zero_credit_at_or_above": 3.85
+    },
+    "max_base_shear_coeff": {
+      "full_credit_at_or_below": 1.67,
+      "zero_credit_at_or_above": 2.25
+    },
+    "max_residual_drift_proxy": {
+      "full_credit_at_or_below": 0.00145,
+      "zero_credit_at_or_above": 0.0045
+    },
+    "max_roof_displacement_in": {
+      "full_credit_at_or_below": 13.6,
+      "zero_credit_at_or_above": 19.0
+    },
+    "collector_force_limit_kip_without_upgrade": 260.0
+  },
+  "reward_weights": {
+    "schema": 0.04,
+    "budget": 0.1,
+    "retrofit_presence": 0.06,
+    "drift": 0.25,
+    "acceleration": 0.18,
+    "base_shear": 0.13,
+    "residual": 0.11,
+    "roof_displacement": 0.05,
+    "collector_detailing": 0.08
+  },
+  "hidden_case_policy": "Hidden cases use the same generator, units, duration, and parameter ranges, but different fixed case parameters from the public calibration cases."
+}

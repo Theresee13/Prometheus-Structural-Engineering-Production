@@ -1,0 +1,32 @@
+[task]
+name = "near_fault_damper_retrofit"
+description = "Optimize a sparse viscous damper and brace retrofit for an eight-story frame under hidden near-fault pulse demands."
+
+[delivery]
+platform = "prometheus"
+eval = false
+
+[environment]
+dockerfile = "environment/Dockerfile"
+cpu = 2
+memory_mb = 4096
+storage_mb = 2048
+internet = false
+timeout_seconds = 900
+
+[difficulty]
+task_type = "structures"
+domain = "seismic_retrofit"
+reward_type = "multi_deterministic_rubrics"
+
+[[outputs]]
+path = "/tmp/output/retrofit_design.json"
+type = "json"
+required = true
+
+[ground_truth]
+in_container = true
+score_epsilon = 0.000001
+max_trivial_score = 0.25
+rendered = false
+

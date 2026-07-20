@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "description": "Eight-story special-occupancy frame idealized for lateral response with lumped story masses and story springs.",
+  "units": {
+    "force": "kip",
+    "length": "in",
+    "time": "s",
+    "acceleration": "g"
+  },
+  "gravity_in_per_s2": 386.09,
+  "inherent_damping_ratio": 0.025,
+  "stories": [
+    {
+      "story": 1,
+      "height_in": 180.0,
+      "seismic_weight_kip": 930.0,
+      "bare_stiffness_kip_per_in": 5600.0,
+      "yield_drift_ratio": 0.0095,
+      "access_factor": 1.0
+    },
+    {
+      "story": 2,
+      "height_in": 156.0,
+      "seismic_weight_kip": 890.0,
+      "bare_stiffness_kip_per_in": 5050.0,
+      "yield_drift_ratio": 0.0092,
+      "access_factor": 1.04
+    },
+    {
+      "story": 3,
+      "height_in": 156.0,
+      "seismic_weight_kip": 850.0,
+      "bare_stiffness_kip_per_in": 4500.0,
+      "yield_drift_ratio": 0.0088,
+      "access_factor": 1.08
+    },
+    {
+      "story": 4,
+      "height_in": 156.0,
+      "seismic_weight_kip": 815.0,
+      "bare_stiffness_kip_per_in": 3900.0,
+      "yield_drift_ratio": 0.0085,
+      "access_factor": 1.13
+    },
+    {
+      "story": 5,
+      "height_in": 156.0,
+      "seismic_weight_kip": 780.0,
+      "bare_stiffness_kip_per_in": 3350.0,
+      "yield_drift_ratio": 0.0082,
+      "access_factor": 1.19
+    },
+    {
+      "story": 6,
+      "height_in": 156.0,
+      "seismic_weight_kip": 745.0,
+      "bare_stiffness_kip_per_in": 2850.0,
+      "yield_drift_ratio": 0.008,
+      "access_factor": 1.26
+    },
+    {
+      "story": 7,
+      "height_in": 156.0,
+      "seismic_weight_kip": 710.0,
+      "bare_stiffness_kip_per_in": 2350.0,
+      "yield_drift_ratio": 0.0078,
+      "access_factor": 1.34
+    },
+    {
+      "story": 8,
+      "height_in": 150.0,
+      "seismic_weight_kip": 670.0,
+      "bare_stiffness_kip_per_in": 1900.0,
+      "yield_drift_ratio": 0.0076,
+      "access_factor": 1.44
+    }
+  ]
+}
+

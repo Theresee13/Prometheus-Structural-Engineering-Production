@@ -1,0 +1,41 @@
+{
+  "type": "object",
+  "required": [
+    "design_id",
+    "story_retrofit",
+    "roof_tuned_mass",
+    "declared_total_cost_kusd"
+  ],
+  "properties": {
+    "design_id": {
+      "type": "string"
+    },
+    "story_retrofit": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "required": [
+          "story",
+          "damper_sets",
+          "brace_area_in2_per_set",
+          "damper_c_kip_s_per_in_per_set",
+          "collector_upgrade"
+        ]
+      }
+    },
+    "roof_tuned_mass": {
+      "type": "object",
+      "required": [
+        "mass_ratio",
+        "period_s",
+        "damping_ratio"
+      ]
+    },
+    "declared_total_cost_kusd": {
+      "type": "number"
+    }
+  }
+}
+

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "budget_kusd": 1040.0,
+  "hard_budget_kusd": 1120.0,
+  "max_total_damper_sets": 10,
+  "max_sets_per_story": 2,
+  "brace_area_bounds_in2_per_set": [
+    4.0,
+    18.0
+  ],
+  "damper_c_bounds_kip_s_per_in_per_set": [
+    1.2,
+    7.5
+  ],
+  "brace_stiffness_kip_per_in_per_in2_per_set": 27.0,
+  "fixed_cost_kusd_per_set": 28.0,
+  "damper_cost_kusd_per_kip_s_per_in_per_set": 5.2,
+  "brace_cost_kusd_per_in2_per_set": 1.25,
+  "collector_upgrade_cost_kusd": 26.0,
+  "collector_force_limit_kip_without_upgrade": 260.0,
+  "roof_tuned_mass": {
+    "mass_ratio_bounds": [
+      0.0,
+      0.025
+    ],
+    "period_s_bounds": [
+      0.75,
+      1.65
+    ],
+    "damping_ratio_bounds": [
+      0.05,
+      0.22
+    ],
+    "fixed_cost_kusd": 74.0,
+    "mass_ratio_cost_kusd_per_1p0": 2800.0,
+    "damping_cost_kusd_per_ratio": 120.0
+  }
+}
